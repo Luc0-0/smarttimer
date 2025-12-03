@@ -9,7 +9,7 @@ Tiny, friendly timing utilities for Python code blocks and functions. Perfect fo
 ## 🚀 Install
 
 ```bash
-pip install smarttimer
+pip install py-smarttimer
 ```
 
 ## 📖 Quick Start
